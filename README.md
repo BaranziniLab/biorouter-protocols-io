@@ -4,7 +4,7 @@ A Biorouter extension for protocols.io.
 
 Search and read protocols.io protocols for method discovery, citation and reproducible protocol review. Your access token goes only to www.protocols.io.
 
-Current version: **0.2.2**
+Current version: **0.2.3**
 
 Source and releases: https://github.com/BaranziniLab/biorouter-protocols-io
 
